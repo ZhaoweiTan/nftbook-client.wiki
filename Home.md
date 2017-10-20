@@ -19,3 +19,9 @@ export PATH=$PATH:{Your Path}/Library/Android/sdk/platform-tools/
 And then run ndk-build
 
 Alternatively, you can use $NDN/ndk-build
+
+
+
+* Configure logic and server side ip address
+
+`nftbook-client/nftBook/src/main/jni/nftBook.cpp`
